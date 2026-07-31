@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTERIOR DESIGN // SARATH MANOJ</title>
+    <meta name="description" content="A luxury Interior Design showcase by Sarath Manoj featuring futuristic white typography, floor plan layout, 360° VR auditorium panorama, and high-resolution interior zone renders.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=Cinzel:wght@600;700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-white">
+
+    <!-- ==========================================
+         1. ELEGANT WHITE LOADING PAGE ("TIME TO FLY")
+         ========================================== -->
+    <div id="loader-overlay" class="loader-overlay-white">
+        <div class="loader-white-content">
+            <h1 class="loader-title-bold">TIME TO FLY</h1>
+            <div class="loader-gold-line"></div>
+            <p class="loader-sub">INTERIOR DESIGN // SARATH MANOJ</p>
+        </div>
+    </div>
+
+
+    <!-- ==========================================
+         2. MINIMAL TRANSPARENT NAVIGATION (NO WHITE BOX, NO LOGO)
+         ========================================== -->
+    <nav class="navbar-transparent" id="navbar">
+        <div class="nav-links-centered">
+            <a href="#hero" class="active">Overview</a>
+            <a href="https://drive.google.com/file/d/1aIWLq4sMZLEXPqCTL5gD47MKnX1UefVU/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="nav-link-drive">Floor Plan <i data-lucide="external-link" class="nav-icon-sm"></i></a>
+            <a href="#zones-section">Interior Zones</a>
+            <a href="#vr-showcase-section">VR Showcase</a>
+        </div>
+    </nav>
+
+
+    <!-- ==========================================
+         SECTION 1: HEROIC SECTION (FULL WHITE FUTURISTIC HEADING - NO BOX)
+         ========================================== -->
+    <header class="hero-image-section" id="hero">
+        <!-- Full-bleed background container -->
+        <div class="hero-bg-wrapper">
+            <img src="assets/hero_new_bg.jpg" alt="Interior Design Showcase" class="hero-bg-img">
+            <div class="hero-vignette-overlay"></div>
+        </div>
+
+        <!-- Clean Left-Side Bottom Heading Area -->
+        <div class="hero-bottom-left-clean">
+            <div class="hero-tag-badge-clean">
+                <i data-lucide="sparkles"></i>
+                <span>SARATH MANOJ ARCHITECTURAL SHOWCASE</span>
+            </div>
+            
+            <h1 class="hero-title-futuristic-white">
+                INTERIOR DESIGN
+            </h1>
+
+            <p class="hero-subtitle-left">
+                A masterwork of spatial design, featuring red suspended aerodynamic wing sculptures and bespoke executive interior environments.
+            </p>
+
+            <div class="hero-actions-clean">
+                <a href="https://drive.google.com/file/d/1aIWLq4sMZLEXPqCTL5gD47MKnX1UefVU/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-hero-action-clean">
+                    <span>OPEN FLOOR PLAN</span>
+                    <i data-lucide="external-link"></i>
+                </a>
+
+                <button id="btn-hero-vr-modal" class="btn-hero-vr">
+                    <i data-lucide="glasses"></i>
+                    <span>360° AUDITORIUM VR</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- ==========================================
+         SECTION 2: FLOOR PLAN LAYOUT BOARD
+         ========================================== -->
+    <section class="section-blueprint" id="blueprint-section">
+        <div class="container-hero-plan">
+            <div class="section-header center">
+                <span class="section-tag">ARCHITECTURAL CONCEPT BOARD</span>
+                <h2 class="section-title"><span class="gradient-text">FLOOR PLAN LAYOUT</span></h2>
+                <p class="section-subtitle">
+                    High-resolution architectural layout board with concept callouts and interior zone renders. Click or zoom for crystal-clear readability.
+                </p>
+            </div>
+
+            <!-- Hero-Sized Floor Plan Showcase Stage -->
+            <div class="hero-blueprint-card">
+                <div class="blueprint-toolbar">
+                    <div class="blueprint-title-tag">
+                        <i data-lucide="map-pin"></i>
+                        <span>ARCHITECTURAL FLOOR PLAN LAYOUT BOARD // HIGH READABILITY VIEW</span>
+                    </div>
+                    <div class="blueprint-controls">
+                        <a href="https://drive.google.com/file/d/1aIWLq4sMZLEXPqCTL5gD47MKnX1UefVU/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="bp-btn bp-btn-drive" title="Open Google Drive Floor Plan Document">
+                            <i data-lucide="external-link"></i>
+                            <span class="bp-btn-lbl">OPEN DRIVE FLOOR PLAN</span>
+                        </a>
+                        <button id="btn-zoom-in" class="bp-btn" title="Zoom In"><i data-lucide="zoom-in"></i></button>
+                        <button id="btn-zoom-out" class="bp-btn" title="Zoom Out"><i data-lucide="zoom-out"></i></button>
+                        <button id="btn-expand-modal" class="bp-btn bp-btn-gold" title="Fullscreen High-Res View"><i data-lucide="maximize-2"></i></button>
+                        <button id="btn-reset-view" class="bp-btn" title="Reset View"><i data-lucide="rotate-ccw"></i></button>
+                    </div>
+                </div>
+
+                <div class="hero-blueprint-stage" id="blueprint-stage">
+                    <div class="isometric-sketch-container" id="sketch-container">
+                        <!-- Hero-Sized Concept Board Image -->
+                        <img src="assets/final_floor_plan.jpg" alt="Architectural Floor Plan Concept Layout Board" class="hero-floor-plan-img" id="main-floorplan-img">
+                    </div>
+                    <a href="https://drive.google.com/file/d/1aIWLq4sMZLEXPqCTL5gD47MKnX1UefVU/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="hero-stage-click-hint" id="stage-click-hint">
+                        <i data-lucide="external-link"></i>
+                        <span>OPEN FULL GOOGLE DRIVE FLOOR PLAN</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Zone Interactive Renders & 360° VR Controller Stage -->
+            <div class="blueprint-details-subwrapper">
+                <!-- Zone Navigation Tabs -->
+                <div class="zone-tabs">
+                    <button class="zone-tab active" data-zone="amphitheater">
+                        <i data-lucide="presentation"></i>
+                        <span>A. Flight Amphitheater</span>
+                    </button>
+                    <button class="zone-tab" data-zone="executive">
+                        <i data-lucide="shield"></i>
+                        <span>B. Managers Cabin</span>
+                    </button>
+                    <button class="zone-tab" data-zone="workstation">
+                        <i data-lucide="layout-grid"></i>
+                        <span>C. Corridor</span>
+                    </button>
+                    <button class="zone-tab" data-zone="reception">
+                        <i data-lucide="concierge-bell"></i>
+                        <span>D. Chill Out Area</span>
+                    </button>
+                    <button class="zone-tab" data-zone="briefing">
+                        <i data-lucide="monitor-play"></i>
+                        <span>E. Managers Cabin 2</span>
+                    </button>
+                    <button class="zone-tab" data-zone="corridor">
+                        <i data-lucide="sparkles"></i>
+                        <span>F. Instilation</span>
+                    </button>
+                </div>
+
+                <!-- Zone Details & Interactive 360° VR Viewer -->
+                <div class="zone-details-card" id="zone-details-card">
+                    <div class="zone-details-header">
+                        <div class="zone-badge" id="zone-badge">ZONE A // FLIGHT AMPHITHEATER</div>
+                        
+                        <!-- Mode Switcher for Zone A: 2D Render vs 360° VR -->
+                        <div class="view-mode-toggle-group" id="vr-toggle-group">
+                            <button class="view-toggle-btn active" id="toggle-2d-view" title="2D High-Res Render">
+                                <i data-lucide="image"></i>
+                                <span>2D Render</span>
+                            </button>
+                            <button class="view-toggle-btn vr-glow" id="toggle-vr-view" title="360° Interactive VR Panorama">
+                                <i data-lucide="glasses"></i>
+                                <span>360° VR View</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="zone-info-split-layout">
+                        <div class="zone-text-column">
+                            <h3 class="zone-title" id="zone-title">Flight Amphitheater</h3>
+                            <p class="zone-desc" id="zone-desc">
+                                A curved, multi-tiered briefing auditorium featuring acoustic slate panels, flight telemetry wall array, ergonomic seating, and interactive 3D Enscape VR panorama.
+                            </p>
+                        </div>
+
+                        <div class="zone-media-column">
+                            <!-- Zone Media Stage (2D Render or Live Interactive 360° VR iFrame) -->
+                            <div class="zone-render-wrapper clickable-zone-render" id="zone-media-wrapper" title="Click to view Fullscreen HD Render">
+                                <!-- 2D Image View -->
+                                <img src="assets/amphitheater_zone.jpg" id="zone-image" alt="Zone Render" class="zone-render-img">
+                                
+                                <!-- Live Interactive 3D Enscape VR iFrame Container -->
+                                <div id="vr-iframe-container" class="vr-iframe-stage hidden">
+                                    <iframe id="vr-enscape-iframe" src="" width="100%" height="100%" frameborder="0" allowfullscreen allow="xr-spatial-tracking"></iframe>
+                                    <div class="vr-stage-banner">
+                                        <i data-lucide="compass"></i>
+                                        <span>CLICK & DRAG TO PAN 360° VR</span>
+                                    </div>
+                                </div>
+
+                                <div class="render-overlay-tag" id="media-type-tag">ARCHITECTURAL INTERIOR RENDER</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         SECTION 3: INTERIOR ZONES (HIGH-RES RENDERS & VR AUDITORIUM CARD)
+         ========================================== -->
+    <section class="section-zones-gallery" id="zones-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">HIGH-RESOLUTION RENDERS & VR</span>
+                <h2 class="section-title">THE ARCHITECTURAL <span class="gradient-text">ZONES</span></h2>
+                <p class="section-subtitle">
+                    Click any zone image to expand into a high-resolution fullscreen architectural preview.
+                </p>
+            </div>
+
+            <div class="zones-cards-grid">
+                <!-- Zone A Card with Interactive VR Launcher -->
+                <div class="zone-card zone-card-vr-featured">
+                    <div class="zone-card-img-box clickable-gallery-img" data-zone-key="amphitheater" data-title="Flight Amphitheater">
+                        <img src="assets/amphitheater_zone.jpg" alt="Flight Amphitheater">
+                        <span class="card-zone-tag">ZONE A // 360° VR</span>
+                        
+                        <button class="card-vr-launch-btn" id="launch-auditorium-vr-btn">
+                            <i data-lucide="glasses"></i>
+                            <span>LAUNCH 360° VR</span>
+                        </button>
+                    </div>
+                    <div class="zone-card-content">
+                        <h3>Flight Amphitheater</h3>
+                        <p>Tiered curved seating with 180° curved LED telemetry wall, soundproofing, and interactive 3D Enscape VR panorama.</p>
+                        <div class="zone-card-footer">
+                            <span><i data-lucide="glasses"></i> Interactive 360° VR</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="zone-card">
+                    <div class="zone-card-img-box clickable-gallery-img" data-zone-key="executive" data-title="Managers Cabin">
+                        <img src="assets/executive_zone.jpg" alt="Managers Cabin">
+                        <span class="card-zone-tag">ZONE B</span>
+                    </div>
+                    <div class="zone-card-content">
+                        <h3>Managers Cabin</h3>
+                        <p>Aero-inspired private glass executive office with custom wing-profile desks.</p>
+                        <div class="zone-card-footer">
+                            <span><i data-lucide="shield-check"></i> Private Executive Suite</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="zone-card">
+                    <div class="zone-card-img-box clickable-gallery-img" data-zone-key="workstation" data-title="Corridor">
+                        <img src="assets/workstation_zone.jpg" alt="Corridor">
+                        <span class="card-zone-tag">ZONE C</span>
+                    </div>
+                    <div class="zone-card-content">
+                        <h3>Corridor</h3>
+                        <p>Main executive passage equipped with acoustic wing dividers and warm linear lighting.</p>
+                        <div class="zone-card-footer">
+                            <span><i data-lucide="layout-grid"></i> Main Corridor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="zone-card">
+                    <div class="zone-card-img-box clickable-gallery-img" data-zone-key="reception" data-title="Chill Out Area">
+                        <img src="assets/reception_zone.jpg" alt="Chill Out Area">
+                        <span class="card-zone-tag">ZONE D</span>
+                    </div>
+                    <div class="zone-card-content">
+                        <h3>Chill Out Area</h3>
+                        <p>Sculptural lounge desk with floating illuminated back-lit wall and seating core.</p>
+                        <div class="zone-card-footer">
+                            <span><i data-lucide="sparkles"></i> Executive Lounge</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="zone-card">
+                    <div class="zone-card-img-box clickable-gallery-img" data-zone-key="briefing" data-title="Managers Cabin 2">
+                        <img src="assets/briefing_zone.jpg" alt="Managers Cabin 2">
+                        <span class="card-zone-tag">ZONE E</span>
+                    </div>
+                    <div class="zone-card-content">
+                        <h3>Managers Cabin 2</h3>
+                        <p>Integrated telemetry screens, luxury leather seating, and electrochromic privacy glass.</p>
+                        <div class="zone-card-footer">
+                            <span><i data-lucide="monitor"></i> Executive Suite 2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zone F: Corridor Kinetic Birds Sculpture Card -->
+                <div class="zone-card">
+                    <div class="zone-card-img-box clickable-gallery-img" data-zone-key="corridor" data-title="Instilation">
+                        <img src="assets/corridor_birds_zone.jpg" alt="Instilation">
+                        <span class="card-zone-tag">ZONE F</span>
+                    </div>
+                    <div class="zone-card-content">
+                        <h3>Instilation</h3>
+                        <p>Suspended ruby-red geometric acrylic bird sculptures with vertical pendant illumination along the main passage.</p>
+                        <div class="zone-card-footer">
+                            <span><i data-lucide="sparkles"></i> Kinetic Installation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         SECTION 4: HIGH-TECH DEDICATED 360° VR SHOWCASE SECTION (CHILL OUT AREA FIRST)
+         ========================================== -->
+    <section class="section-vr-showcase" id="vr-showcase-section">
+        <div class="container-hero-plan">
+            <div class="section-header center">
+                <span class="section-tag">
+                    <i data-lucide="glasses"></i>
+                    <span>IMMERSIVE SPATIAL EXPERIENCE</span>
+                </span>
+                <h2 class="section-title">LOUNGE & THEATER <span class="gradient-text">360° VR</span></h2>
+                <p class="section-subtitle">
+                    Immerse yourself in interactive 360° virtual reality panoramas. Choose a space below to launch real-time spatial navigation.
+                </p>
+
+                <!-- High-Tech Interactive VR Switcher Cards (Chill Out Area First) -->
+                <div class="vr-showcase-switcher-grid">
+                    <!-- Space 01: Chill Out Area (Default Active) -->
+                    <div class="vr-switcher-card active" id="vr-tab-chillout">
+                        <div class="vr-card-thumb">
+                            <img src="assets/reception_zone.jpg" alt="Chill Out Area Preview">
+                            <span class="vr-thumb-badge"><i data-lucide="globe"></i> 360° VR</span>
+                        </div>
+                        <div class="vr-card-info">
+                            <span class="vr-space-code">SPACE 01 // EXECUTIVE LOUNGE</span>
+                            <h4 class="vr-space-title">Chill Out Area</h4>
+                            <p class="vr-space-sub">Sculptural lounge desk & turbine intake seating.</p>
+                        </div>
+                        <div class="vr-card-indicator">
+                            <i data-lucide="play-circle"></i>
+                        </div>
+                    </div>
+
+                    <!-- Space 02: Flight Amphitheater -->
+                    <div class="vr-switcher-card" id="vr-tab-theater">
+                        <div class="vr-card-thumb">
+                            <img src="assets/amphitheater_zone.jpg" alt="Flight Amphitheater Preview">
+                            <span class="vr-thumb-badge"><i data-lucide="globe"></i> 360° VR</span>
+                        </div>
+                        <div class="vr-card-info">
+                            <span class="vr-space-code">SPACE 02 // AUDITORIUM</span>
+                            <h4 class="vr-space-title">Flight Amphitheater</h4>
+                            <p class="vr-space-sub">Curved briefing auditorium with telemetry array.</p>
+                        </div>
+                        <div class="vr-card-indicator">
+                            <i data-lucide="play-circle"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dedicated 360° VR Box Showcase Stage -->
+            <div class="vr-showcase-card">
+                <div class="vr-showcase-toolbar">
+                    <div class="vr-showcase-title-tag" id="vr-showcase-title-tag">
+                        <span class="live-dot-pulse"></span>
+                        <i data-lucide="glasses"></i>
+                        <span>CHILL OUT AREA // INTERACTIVE 360° VR PANORAMA</span>
+                    </div>
+                    <div class="vr-showcase-meta-status">
+                        <span class="vr-meta-item"><i data-lucide="cpu"></i> ENSCAPE 3D</span>
+                        <span class="vr-meta-item"><i data-lucide="sparkles"></i> REAL-TIME</span>
+                    </div>
+                    <div class="vr-showcase-actions">
+                        <button id="btn-fullscreen-showcase-vr" class="bp-btn bp-btn-gold-glow" title="Fullscreen 360° VR View">
+                            <i data-lucide="maximize-2"></i>
+                            <span class="btn-lbl">FULLSCREEN VR</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Always Visible Live 360° Enscape VR iFrame Container (Default: Chill Out Area VR Link) -->
+                <div class="vr-showcase-stage">
+                    <iframe id="main-vr-showcase-iframe" src="https://api2.enscape3d.com/v3/view/51c8b393-7a2c-4b56-a4fb-baa117ba8951" width="100%" height="100%" frameborder="0" allowfullscreen allow="xr-spatial-tracking"></iframe>
+                    
+                    <div class="vr-showcase-hud-overlay">
+                        <div class="vr-hud-compass">
+                            <i data-lucide="compass"></i>
+                            <span>INTERACTIVE 360° PANORAMA // CLICK & DRAG TO ROTATE VIEW</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         CLEAN FULLSCREEN ARCHITECTURAL ZONE IMAGE LIGHTBOX MODAL
+         ========================================== -->
+    <div id="zone-image-modal" class="vr-modal-backdrop hidden">
+        <div class="vr-modal-container clean-zone-modal-container">
+            <div class="vr-modal-header clean-modal-header">
+                <div class="clean-modal-titles">
+                    <h2 class="clean-modal-main-heading" id="clean-zone-heading">Flight Amphitheater</h2>
+                    <span class="clean-modal-sub-heading" id="clean-zone-subheading">Sarath Manoj Interior Design</span>
+                </div>
+                <button id="close-zone-modal" class="vr-modal-close-btn" title="Close Lightbox">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div class="vr-modal-body clean-modal-body">
+                <img src="" alt="Architectural Zone Render" id="zone-modal-img" class="clean-modal-main-img">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ==========================================
+         FULLSCREEN HD FLOOR PLAN LIGHTBOX MODAL
+         ========================================== -->
+    <div id="floorplan-modal" class="vr-modal-backdrop hidden">
+        <div class="vr-modal-container fp-modal-container">
+            <div class="vr-modal-header">
+                <div class="vr-modal-title">
+                    <i data-lucide="map-pin"></i>
+                    <span>ARCHITECTURAL FLOOR PLAN LAYOUT BOARD // FULLSCREEN READABILITY VIEW</span>
+                </div>
+                <button id="close-fp-modal" class="vr-modal-close-btn" title="Close Lightbox">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div class="vr-modal-body fp-modal-body">
+                <img src="assets/final_floor_plan.jpg" alt="Architectural Floor Plan Concept Board" class="fp-modal-img">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ==========================================
+         FULLSCREEN 360° VR PANORAMA MODAL
+         ========================================== -->
+    <div id="vr-modal" class="vr-modal-backdrop hidden">
+        <div class="vr-modal-container">
+            <div class="vr-modal-header">
+                <div class="vr-modal-title">
+                    <i data-lucide="glasses"></i>
+                    <span id="vr-modal-heading-title">360° INTERACTIVE VR PANORAMA</span>
+                </div>
+                <button id="close-vr-modal" class="vr-modal-close-btn" title="Close VR View">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div class="vr-modal-body">
+                <iframe id="modal-enscape-iframe" src="" width="100%" height="100%" frameborder="0" allowfullscreen allow="xr-spatial-tracking"></iframe>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-links">
+                    <a href="#hero">Overview</a>
+                    <a href="https://drive.google.com/file/d/1aIWLq4sMZLEXPqCTL5gD47MKnX1UefVU/view?usp=sharing" target="_blank" rel="noopener noreferrer">Floor Plan (Drive)</a>
+                    <a href="#zones-section">Interior Zones</a>
+                    <a href="#vr-showcase-section">VR Showcase</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sarath Manoj . All rights reserved.</p>
+                <p class="tech-stack">Luxury Architectural Spatial Design</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Bundle -->
+    <script src="app.js"></script>
+</body>
+</html>
